@@ -1426,7 +1426,9 @@ body.menu-open .nav__burger span:nth-child(3) { transform: translateY(-7.5px) ro
   .hero__cta-row { flex-direction: column; }
   .hero__cta-row .btn { width: 100%; justify-content: center; }
 
-  .metrics-strip { flex-direction: column; gap: 0; }
+  /* stretch: každý řádek na celou šířku, jinak se centruje podle vlastní
+     délky a řádky pod sebou poskakují doleva/doprava */
+  .metrics-strip { flex-direction: column; align-items: stretch; gap: 0; }
   .metric {
     padding: 18px 0;
     border-bottom: 1px solid rgba(255,255,255,.08);
@@ -1434,7 +1436,9 @@ body.menu-open .nav__burger span:nth-child(3) { transform: translateY(-7.5px) ro
   }
   .metric:last-child { border-bottom: none; }
   .metric__sep { display: none; }
-  .metric__top { margin-bottom: 0; }
+  /* pevná šířka sloupce s číslem → popisky začínají všechny pod sebou */
+  .metric__top { margin-bottom: 0; flex: 0 0 148px; }
+  .metric__label { white-space: normal; }
   .metric__num { font-size: 32px; }
 
   .about-grid { grid-template-columns: 1fr; gap: 36px; }
