@@ -1,4 +1,5 @@
 import { Hairline, Reveal, SectionEyebrow } from './Reveal'
+import { Wordmark } from './Wordmark'
 
 export function About() {
   return (
@@ -7,8 +8,8 @@ export function About() {
         <div>
           <Reveal>
             <SectionEyebrow>O nás</SectionEyebrow>
-            <h2 className="max-w-[12ch] font-display text-[42px] font-light leading-[0.95] tracking-[-0.03em] text-ink md:text-[64px]">
-              JAKES.ESTATE
+            <h2 className="overflow-visible leading-none">
+              <Wordmark size="section" />
             </h2>
           </Reveal>
           <Hairline className="mt-8 max-w-[120px]" />

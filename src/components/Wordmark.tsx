@@ -1,12 +1,16 @@
 type WordmarkProps = {
   tone?: 'dark' | 'light'
+  size?: 'nav' | 'section'
   className?: string
 }
 
-export function Wordmark({ tone = 'dark', className = '' }: WordmarkProps) {
+export function Wordmark({ tone = 'dark', size = 'nav', className = '' }: WordmarkProps) {
+  const sizeClass =
+    size === 'section' ? 'text-[28px] md:text-[36px]' : 'text-[15px] md:text-[17px]'
+
   return (
     <span
-      className={`wordmark inline-flex items-baseline whitespace-nowrap font-sans text-[15px] font-extrabold uppercase not-italic leading-none tracking-[0.04em] md:text-[17px] ${
+      className={`wordmark inline-flex items-baseline whitespace-nowrap font-sans font-extrabold uppercase not-italic leading-none tracking-[0.04em] ${sizeClass} ${
         tone === 'light' ? 'text-white' : 'text-[#0A0A08]'
       } ${className}`}
     >

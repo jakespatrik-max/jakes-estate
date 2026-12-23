@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { About } from './components/About'
 import { Approach } from './components/Approach'
-import { BeforeAfter } from './components/BeforeAfter'
 import { Completed } from './components/Completed'
 import { Contact, Footer } from './components/ContactFooter'
 import { Hero } from './components/Hero'
@@ -52,7 +51,6 @@ export default function App() {
         <Pillars />
         <PhilosophyBand />
         <Participation onConsult={() => openConsult()} />
-        <BeforeAfter />
         <Portfolio onOpen={setPortfolioProject} />
         <Completed onOpen={setCompletedProject} />
         <Approach />
