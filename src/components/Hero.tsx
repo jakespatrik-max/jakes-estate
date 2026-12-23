@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { luxEase, usePrefersReducedMotion } from '../lib'
+import { HeroAtmosphere } from './HeroAtmosphere'
 
 type HeroProps = {
   onConsult: () => void
@@ -27,11 +28,7 @@ export function Hero({ onConsult }: HeroProps) {
         animate={reduced ? undefined : { scale: 1.04 }}
         transition={{ duration: 1.8, ease: luxEase }}
       >
-        <img
-          src="/img/hero-prague-sunset.jpg"
-          alt="Pražské střechy, barokní kupole a Vltava v mlze při zlatém západu slunce"
-          className="h-full w-full object-cover object-[68%_center] md:object-[62%_center]"
-        />
+        <HeroAtmosphere />
       </motion.div>
 
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(22,14,8,0.74)_0%,rgba(22,14,8,0.46)_30%,rgba(22,14,8,0.12)_54%,rgba(22,14,8,0)_74%)]" />

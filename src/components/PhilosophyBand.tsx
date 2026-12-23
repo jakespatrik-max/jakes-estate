@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react'
 import { Reveal, SectionEyebrow } from './Reveal'
 
 export function PhilosophyBand() {
@@ -10,6 +11,16 @@ export function PhilosophyBand() {
             alt="Obývací pokoj Chalet Leo s koňakovou koženou sedačkou, závěsným krbem a jídelním stolem"
             className="h-full w-full object-cover object-center"
           />
+          <a
+            href="https://chaletleo.cz"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Otevřít web Chalet Leo na chaletleo.cz"
+            className="absolute bottom-3 right-3 inline-flex min-h-10 items-center gap-1.5 bg-[#160e08]/64 px-3 py-2 text-[11px] uppercase tracking-[0.16em] text-limestone backdrop-blur-[6px] transition-colors hover:bg-[#160e08]/80 hover:text-brass md:bottom-4 md:right-4"
+          >
+            Chaletleo.cz
+            <ArrowUpRight size={14} strokeWidth={1.4} aria-hidden="true" />
+          </a>
         </div>
         <div className="flex items-center bg-limestone px-5 py-16 md:px-12 lg:px-16 lg:py-24">
           <Reveal>
