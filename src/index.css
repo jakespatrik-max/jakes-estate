@@ -216,13 +216,13 @@ section[id] {
   position: absolute;
   left: 0;
   top: 0;
-  width: 12px;
-  height: 12px;
-  margin-left: -6px;
-  margin-top: -6px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  margin-top: -7px;
   border-radius: 999px;
-  background: radial-gradient(circle, rgba(236, 228, 218, 0.3) 0%, rgba(214, 204, 192, 0.18) 48%, transparent 74%);
-  filter: blur(1.6px);
+  background: radial-gradient(circle, rgba(242, 234, 224, 0.3) 0%, rgba(220, 210, 198, 0.2) 46%, transparent 72%);
+  filter: blur(1.1px);
   animation: hero-smoke-rise 7.5s ease-out infinite;
 }
 
@@ -289,14 +289,23 @@ section[id] {
   }
   14% {
     opacity: 0.28;
+    transform: translate3d(1.6px, -7px, 0) scale(0.86);
   }
-  55% {
-    opacity: 0.16;
-    transform: translate3d(5px, -18px, 0) scale(1.05);
+  36% {
+    opacity: 0.22;
+    transform: translate3d(-1.2px, -16px, 0) scale(0.98);
+  }
+  58% {
+    opacity: 0.14;
+    transform: translate3d(4.4px, -25px, 0) scale(1.12);
+  }
+  80% {
+    opacity: 0.06;
+    transform: translate3d(2.2px, -32px, 0) scale(1.24);
   }
   100% {
     opacity: 0;
-    transform: translate3d(11px, -36px, 0) scale(1.35);
+    transform: translate3d(8px, -38px, 0) scale(1.35);
   }
 }
 
