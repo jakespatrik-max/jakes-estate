@@ -112,7 +112,7 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: 'chalet-leo',
     title: 'Chalet Leo',
-    status: 'Připravujeme',
+    status: 'Aktivní',
     kind: 'Rekreační nemovitost',
     location: 'Krkonoše',
     image: '/img/project-chalet-leo.jpg',
@@ -166,7 +166,7 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: 'kourim',
     title: 'BD Rezidence Kouřim',
-    status: 'V realizaci',
+    status: 'Připravujeme',
     kind: 'Development',
     location: 'Kouřim',
     image: '/img/project-kourim.jpg',
@@ -189,7 +189,7 @@ export const portfolioProjects: PortfolioProject[] = [
     id: 'loucna',
     title: 'BD Loučná',
     status: 'Dokončeno',
-    kind: 'Rekonstrukce · Nájemní bydlení',
+    kind: 'Nájemní bydlení',
     location: 'Loučná u Litvínova',
     image: '/img/project-loucna-lom.jpg',
     metric: '61 %',
@@ -204,10 +204,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     id: 'plzen',
     title: 'BD u Plzně',
-    status: 'Připravujeme',
-    kind: 'Development · Nájemní bydlení',
+    status: 'Aktivní',
+    kind: 'Nájemní bydlení',
     location: 'Plzeň',
     image: '/img/project-line-plzen.jpg',
+    metric: '89 %',
+    metricLabel: 'Růst za 1 rok od nákupu',
     summary: 'Připravovaný projekt nájemního bydlení.',
     details: [
       'Developerský záměr nájemního bydlení u Plzně.',

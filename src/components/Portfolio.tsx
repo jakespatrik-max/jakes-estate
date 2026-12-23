@@ -157,52 +157,77 @@ export function Portfolio({ onOpen }: PortfolioProps) {
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
       >
+        {visible.length === 0 ? (
+          <p className="px-5 pb-2 text-[15px] leading-7 text-body md:px-10 lg:px-16">
+            V této kategorii teď není žádný projekt.
+          </p>
+        ) : null}
         {visible.map((project) => (
           <article
             key={project.id}
             data-portfolio-card
             className="w-[calc((100%-1.25rem)/1.25)] shrink-0 snap-start md:w-[calc((100%-2.5rem)/2.3)] lg:w-[calc((100%-3.75rem)/3.5)]"
           >
-            <button
-              type="button"
-              onClick={() => openProject(project)}
-              className="group block w-full bg-card text-left"
-            >
-              <div className="relative aspect-[4/3] overflow-hidden bg-travertine">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  draggable={false}
-                  className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
-                />
-              </div>
-              <div className="px-5 py-6">
-                <div className="flex items-center justify-between gap-3 text-[11px] uppercase tracking-[0.16em] text-muted">
-                  <span>{project.status}</span>
-                  <span>{project.location}</span>
+            <div className="group flex h-full flex-col bg-card text-left">
+              <button
+                type="button"
+                onClick={() => openProject(project)}
+                className="block w-full text-left"
+              >
+                <div className="relative aspect-[4/3] overflow-hidden bg-travertine">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    draggable={false}
+                    className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
+                  />
                 </div>
-                <h3 className="mt-3 font-display text-[28px] font-light leading-tight text-ink">
-                  {project.title}
-                </h3>
-                <p className="mt-2 text-[14px] leading-6">{project.kind}</p>
-                <div className="mt-5 flex items-end justify-between gap-4">
-                  {project.metric ? (
-                    <p>
-                      <span className="tabular font-display text-[28px] text-ink">{project.metric}</span>
-                      <span className="mt-1 block text-[12px] uppercase tracking-[0.14em] text-muted">
-                        {project.metricLabel}
-                      </span>
-                    </p>
-                  ) : (
-                    <p className="text-[12px] uppercase tracking-[0.14em] text-muted">{project.status}</p>
-                  )}
-                  <span className="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.16em] text-brass">
+                <div className="px-5 pt-6">
+                  <div className="flex items-center justify-between gap-3 text-[11px] uppercase tracking-[0.16em] text-muted">
+                    <span>{project.status}</span>
+                    <span>{project.location}</span>
+                  </div>
+                  <h3 className="mt-3 font-display text-[28px] font-light leading-tight text-ink">
+                    {project.title}
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-6">{project.kind}</p>
+                </div>
+              </button>
+              <div className="mt-auto flex items-end justify-between gap-4 px-5 pb-6 pt-5">
+                {project.metric ? (
+                  <p>
+                    <span className="tabular font-display text-[28px] text-ink">{project.metric}</span>
+                    <span className="mt-1 block text-[12px] uppercase tracking-[0.14em] text-muted">
+                      {project.metricLabel}
+                    </span>
+                  </p>
+                ) : (
+                  <p className="text-[12px] uppercase tracking-[0.14em] text-muted">{project.status}</p>
+                )}
+                <div className="flex shrink-0 items-center gap-3">
+                  {project.href ? (
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.16em] text-brass"
+                    >
+                      Web
+                      <ArrowUpRight size={14} strokeWidth={1.4} />
+                    </a>
+                  ) : null}
+                  <button
+                    type="button"
+                    onClick={() => openProject(project)}
+                    className="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.16em] text-brass"
+                  >
                     Detail
                     <ArrowUpRight size={14} strokeWidth={1.4} />
-                  </span>
+                  </button>
                 </div>
               </div>
-            </button>
+            </div>
           </article>
         ))}
       </div>
