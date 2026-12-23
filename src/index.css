@@ -130,6 +130,186 @@ section[id] {
   scrollbar-width: none;
 }
 
+.hero-kenburns {
+  transform-origin: center center;
+  animation: hero-kenburns 26s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.hero-mist,
+.hero-birds,
+.hero-smoke {
+  pointer-events: none;
+}
+
+.hero-mist {
+  position: absolute;
+  left: -18%;
+  width: 136%;
+  height: 28%;
+  border-radius: 999px;
+  filter: blur(42px);
+  mix-blend-mode: screen;
+}
+
+.hero-mist-a {
+  top: 34%;
+  background:
+    radial-gradient(ellipse at 28% 50%, rgba(244, 214, 164, 0.16), transparent 62%),
+    linear-gradient(90deg, transparent 0%, rgba(232, 196, 142, 0.1) 38%, rgba(247, 226, 186, 0.14) 62%, transparent 100%);
+  animation: hero-mist-drift 38s ease-in-out infinite alternate;
+}
+
+.hero-mist-b {
+  top: 42%;
+  height: 22%;
+  background:
+    radial-gradient(ellipse at 68% 40%, rgba(236, 206, 154, 0.12), transparent 58%),
+    linear-gradient(90deg, transparent 8%, rgba(247, 232, 204, 0.08) 46%, transparent 92%);
+  animation: hero-mist-drift 46s ease-in-out infinite alternate-reverse;
+}
+
+.hero-birds {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-bird {
+  position: absolute;
+  left: -4%;
+  opacity: 0;
+  animation-name: hero-bird-glide;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.hero-bird svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.hero-bird path {
+  fill: none;
+  stroke: rgba(42, 28, 18, 0.28);
+  stroke-width: 1.15;
+  stroke-linecap: round;
+}
+
+.hero-bird-wing {
+  transform-origin: 12px 7.2px;
+  animation: hero-bird-wing 1.8s ease-in-out infinite;
+}
+
+.hero-bird-wing-right {
+  animation-delay: 0.12s;
+}
+
+.hero-smoke {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.hero-smoke-puff {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  margin-top: -4.5px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(232, 224, 214, 0.3) 0%, rgba(214, 204, 192, 0.16) 46%, transparent 72%);
+  filter: blur(1.4px);
+  animation: hero-smoke-rise 7.5s ease-out infinite;
+}
+
+.hero-smoke-puff-late {
+  animation-delay: 2.4s;
+}
+
+.hero-smoke-puff-later {
+  animation-delay: 4.8s;
+}
+
+@keyframes hero-kenburns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes hero-mist-drift {
+  from {
+    transform: translate3d(-3.5%, 0, 0);
+  }
+  to {
+    transform: translate3d(3.5%, 0, 0);
+  }
+}
+
+@keyframes hero-bird-glide {
+  0%,
+  8% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+  }
+  12% {
+    opacity: 0.34;
+  }
+  28% {
+    opacity: 0.28;
+    transform: translate3d(108vw, -10px, 0);
+  }
+  32%,
+  100% {
+    opacity: 0;
+    transform: translate3d(112vw, -12px, 0);
+  }
+}
+
+@keyframes hero-bird-wing {
+  0%,
+  100% {
+    transform: rotate(8deg);
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+}
+
+@keyframes hero-smoke-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.7);
+  }
+  14% {
+    opacity: 0.28;
+  }
+  55% {
+    opacity: 0.16;
+    transform: translate3d(5px, -18px, 0) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(11px, -36px, 0) scale(1.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-kenburns,
+  .hero-mist,
+  .hero-bird,
+  .hero-bird-wing,
+  .hero-smoke-puff {
+    animation: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
