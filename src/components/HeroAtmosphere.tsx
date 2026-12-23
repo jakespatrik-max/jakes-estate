@@ -12,7 +12,6 @@ type SmokeAnchor = {
 }
 
 const CHIMNEYS: Chimney[] = [
-  { x: 348, y: 526 },
   { x: 768, y: 518 },
   { x: 896, y: 508 },
   { x: 1078, y: 518 },
