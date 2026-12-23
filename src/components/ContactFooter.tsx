@@ -12,7 +12,7 @@ export function Contact({ onConsult }: ContactProps) {
       <div className="mx-auto grid max-w-[1440px] gap-14 px-5 py-24 md:px-10 md:py-32 lg:grid-cols-[1.1fr_0.9fr] lg:px-16">
         <Reveal>
           <SectionEyebrow>Kontakt</SectionEyebrow>
-          <h2 className="max-w-[12ch] font-display text-[42px] font-light leading-[0.95] tracking-[-0.03em] md:text-[64px]">
+          <h2 className="max-w-[12ch] font-display text-[42px] leading-[0.95] tracking-[-0.03em] md:text-[64px]">
             Pojďme se bavit o konkrétní investici.
           </h2>
           <p className="mt-8 max-w-xl text-[16px] leading-8 text-limestone/72">

@@ -43,7 +43,7 @@ function Counter({
   return (
     <span
       ref={ref}
-      className="tabular kpi-figure whitespace-nowrap font-display text-[40px] font-light tracking-[-0.03em] text-limestone md:text-[44px] xl:text-[48px]"
+      className="tabular kpi-figure whitespace-nowrap font-display text-[40px] tracking-[-0.03em] text-limestone md:text-[44px] xl:text-[48px]"
     >
       {prefix}
       {formatCount(shown)}

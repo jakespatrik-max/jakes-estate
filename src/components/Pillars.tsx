@@ -33,7 +33,7 @@ export function Pillars() {
       <div className="relative z-10 mx-auto max-w-[1440px] px-5 py-24 md:px-10 md:py-32 lg:px-16">
         <Reveal>
           <SectionEyebrow>Co děláme</SectionEyebrow>
-          <h2 className="max-w-[14ch] font-display text-[40px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[58px]">
+          <h2 className="max-w-[14ch] font-display text-[40px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[58px]">
             Tři pilíře portfolia
           </h2>
         </Reveal>
@@ -43,7 +43,7 @@ export function Pillars() {
           {pillars.map((pillar, index) => (
             <Reveal key={pillar.title} delay={index * 0.08} className="border-t border-ink/10 pt-8">
               <p className="tabular text-[12px] tracking-[0.22em] text-brass">{pillar.index}</p>
-              <h3 className="mt-5 font-display text-[28px] font-light leading-tight tracking-[-0.02em] text-ink">
+              <h3 className="mt-5 font-display text-[28px] leading-tight tracking-[-0.02em] text-ink">
                 {pillar.title}
               </h3>
               <p className="mt-4 text-[15px] leading-7">{pillar.text}</p>
