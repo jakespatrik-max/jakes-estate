@@ -25,7 +25,7 @@ export function PhilosophyBand() {
         <div className="flex items-center bg-limestone px-5 py-16 md:px-12 lg:px-16 lg:py-24">
           <Reveal>
             <SectionEyebrow>Filozofie · Privátní participace</SectionEyebrow>
-            <h2 className="max-w-[13ch] font-display text-[38px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[52px]">
+            <h2 className="max-w-[13ch] font-display text-[38px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[52px]">
               Tichý luxus stojí na klidu, proporci a kontrole.
             </h2>
             <p className="mt-8 max-w-xl text-[16px] leading-8">

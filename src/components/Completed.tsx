@@ -55,7 +55,7 @@ export function Completed({ onOpen }: CompletedProps) {
         <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <Reveal>
             <SectionEyebrow>Dokončené developerské projekty</SectionEyebrow>
-            <h2 className="max-w-[16ch] font-display text-[40px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
+            <h2 className="max-w-[16ch] font-display text-[40px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
               153 bytů napříč 6 projekty
             </h2>
             <p className="mt-6 max-w-2xl text-[16px] leading-8">
@@ -64,7 +64,7 @@ export function Completed({ onOpen }: CompletedProps) {
             </p>
           </Reveal>
           <Reveal delay={0.08} className="lg:text-right">
-            <p className="tabular font-display text-[64px] font-light leading-none text-ink">153</p>
+            <p className="tabular font-display text-[64px] leading-none text-ink">153</p>
             <p className="mt-2 text-[12px] uppercase tracking-[0.16em] text-muted">
               bytů realizováno
             </p>
@@ -102,7 +102,7 @@ export function Completed({ onOpen }: CompletedProps) {
                   <p className="tabular font-display text-[28px] text-ink">{project.units}</p>
                   <p className="text-[12px] uppercase tracking-[0.14em] text-muted">bytů</p>
                 </div>
-                <h3 className="mt-2 font-display text-[26px] font-light text-ink">{project.title}</h3>
+                <h3 className="mt-2 font-display text-[26px] text-ink">{project.title}</h3>
                 <p className="mt-2 text-[13px] uppercase tracking-[0.14em] text-muted">
                   {project.city} · {project.year}
                 </p>

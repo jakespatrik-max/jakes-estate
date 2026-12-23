@@ -12,7 +12,7 @@ export function Participation({ onConsult }: ParticipationProps) {
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
           <Reveal>
             <SectionEyebrow>Spolupráce na projektech</SectionEyebrow>
-            <h2 className="max-w-[12ch] font-display text-[40px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
+            <h2 className="max-w-[12ch] font-display text-[40px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
               Privátní účast na konkrétním projektu
             </h2>
           </Reveal>
@@ -31,7 +31,7 @@ export function Participation({ onConsult }: ParticipationProps) {
           {participationTypes.map((item, index) => (
             <Reveal key={item.title} delay={index * 0.07} className="bg-limestone px-6 py-8">
               <p className="text-[11px] uppercase tracking-[0.2em] text-brass">Aktuálně připravujeme</p>
-              <h3 className="mt-4 font-display text-[28px] font-light text-ink">{item.title}</h3>
+              <h3 className="mt-4 font-display text-[28px] text-ink">{item.title}</h3>
               <p className="mt-3 text-[15px] leading-7">{item.text}</p>
             </Reveal>
           ))}

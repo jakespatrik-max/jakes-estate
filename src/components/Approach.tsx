@@ -9,7 +9,7 @@ export function Approach() {
         <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-10 md:py-32 lg:px-16">
           <Reveal>
             <SectionEyebrow>Jak přemýšlíme o investování</SectionEyebrow>
-            <h2 className="max-w-[16ch] font-display text-[40px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
+            <h2 className="max-w-[16ch] font-display text-[40px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
               Čtyři rozhodnutí, která drží hodnotu
             </h2>
           </Reveal>
@@ -17,8 +17,8 @@ export function Approach() {
           <div className="mt-12 grid gap-10 md:grid-cols-2 xl:grid-cols-4">
             {philosophy.map((item, index) => (
               <Reveal key={item.title} delay={index * 0.06}>
-                <p className="font-display text-[42px] font-light text-brass">{item.numeral}</p>
-                <h3 className="mt-4 font-display text-[26px] font-light leading-tight text-ink">
+                <p className="font-display text-[42px] text-brass">{item.numeral}</p>
+                <h3 className="mt-4 font-display text-[26px] leading-tight text-ink">
                   {item.title}
                 </h3>
                 <p className="mt-4 text-[15px] leading-7">{item.text}</p>
@@ -32,7 +32,7 @@ export function Approach() {
         <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-10 md:py-32 lg:px-16">
           <Reveal>
             <SectionEyebrow>Jak spolupráce vypadá</SectionEyebrow>
-            <h2 className="max-w-[14ch] font-display text-[40px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
+            <h2 className="max-w-[14ch] font-display text-[40px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
               Od prvního hovoru k reportingu
             </h2>
           </Reveal>
@@ -41,7 +41,7 @@ export function Approach() {
             {processSteps.map((step, index) => (
               <Reveal key={step.index} delay={index * 0.06} className="border-t border-ink/10 pt-6">
                 <p className="tabular text-[12px] tracking-[0.22em] text-brass">{step.index}</p>
-                <h3 className="mt-4 font-display text-[26px] font-light text-ink">{step.title}</h3>
+                <h3 className="mt-4 font-display text-[26px] text-ink">{step.title}</h3>
                 <p className="mt-3 text-[15px] leading-7">{step.text}</p>
               </Reveal>
             ))}
@@ -53,7 +53,7 @@ export function Approach() {
         <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-10 md:py-32 lg:px-16">
           <Reveal>
             <SectionEyebrow>V médiích</SectionEyebrow>
-            <h2 className="font-display text-[40px] font-light tracking-[-0.03em] text-ink md:text-[56px]">
+            <h2 className="font-display text-[40px] tracking-[-0.03em] text-ink md:text-[56px]">
               Tisk
             </h2>
           </Reveal>
@@ -69,7 +69,7 @@ export function Approach() {
                 >
                   <p className="text-[12px] uppercase tracking-[0.16em] text-brass">{item.outlet}</p>
                   <p className="text-[13px] text-muted">{item.date}</p>
-                  <p className="font-display text-[24px] font-light leading-snug text-ink transition-colors group-hover:text-brass md:text-[28px]">
+                  <p className="font-display text-[24px] leading-snug text-ink transition-colors group-hover:text-brass md:text-[28px]">
                     „{item.title}“
                   </p>
                   <ArrowUpRight

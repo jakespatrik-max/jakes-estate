@@ -114,7 +114,7 @@ export function Portfolio({ onOpen }: PortfolioProps) {
       <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-10 md:py-32 lg:px-16">
         <Reveal>
           <SectionEyebrow>Portfolio & Aktuální projekty</SectionEyebrow>
-          <h2 className="max-w-[14ch] font-display text-[40px] font-light leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
+          <h2 className="max-w-[14ch] font-display text-[40px] leading-[0.96] tracking-[-0.03em] text-ink md:text-[56px]">
             Vybrané realizace a příležitosti
           </h2>
           <p className="mt-6 max-w-2xl text-[16px] leading-8">
@@ -187,7 +187,7 @@ export function Portfolio({ onOpen }: PortfolioProps) {
                     <span>{project.status}</span>
                     <span>{project.location}</span>
                   </div>
-                  <h3 className="mt-3 font-display text-[28px] font-light leading-tight text-ink">
+                  <h3 className="mt-3 font-display text-[28px] leading-tight text-ink">
                     {project.title}
                   </h3>
                   <p className="mt-2 text-[14px] leading-6">{project.kind}</p>

@@ -8,7 +8,7 @@
   --color-body: #56514a;
   --color-muted: #878177;
   --color-brass: #c49a5a;
-  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-display: "Instrument Serif", "Times New Roman", serif;
   --font-sans: "Inter", system-ui, sans-serif;
   --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -57,6 +57,8 @@ section[id] {
 
 .font-display {
   font-family: var(--font-display);
+  font-weight: 400;
+  font-synthesis: none;
 }
 
 .kpi-figure {

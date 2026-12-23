@@ -27,7 +27,7 @@ export function About() {
           </Reveal>
 
           <Reveal delay={0.12} className="mt-12 border-l border-brass/70 pl-6">
-            <blockquote className="font-display text-[26px] font-light italic leading-snug tracking-[-0.02em] text-ink md:text-[32px]">
+            <blockquote className="font-display text-[26px] italic leading-snug tracking-[-0.02em] text-ink md:text-[32px]">
               „Dlouhodobá hodnota, ochrana kapitálu a kontrola nad projektem. Výnos má být důsledkem
               dobře odvedené práce, ne náhodou trhu.“
             </blockquote>

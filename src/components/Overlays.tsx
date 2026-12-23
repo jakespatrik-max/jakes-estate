@@ -110,7 +110,7 @@ export function ProjectDrawer({ project, onClose, onInquire }: ProjectDrawerProp
             <p className="text-[11px] uppercase tracking-[0.18em] text-brass">
               {project.status} · {project.location}
             </p>
-            <h2 id={titleId} className="mt-3 font-display text-[36px] font-light leading-tight text-ink">
+            <h2 id={titleId} className="mt-3 font-display text-[36px] leading-tight text-ink">
               {project.title}
             </h2>
             <p className="mt-3 text-[15px]">{project.kind}</p>
@@ -186,7 +186,7 @@ export function CompletedModal({ project, onClose, onInquire }: CompletedModalPr
             <p className="text-[11px] uppercase tracking-[0.18em] text-brass">
               {project.city} · {project.year}
             </p>
-            <h2 id={titleId} className="mt-3 font-display text-[36px] font-light text-ink">
+            <h2 id={titleId} className="mt-3 font-display text-[36px] text-ink">
               {project.title}
             </h2>
             <p className="mt-3 tabular text-[15px] text-ink">
@@ -301,7 +301,7 @@ export function ConsultDrawer({ open, projectName, onClose, onPrivacy }: Consult
       <CloseButton onClose={onClose} />
       <div className="px-6 py-8 md:px-8">
         <p className="text-[11px] uppercase tracking-[0.18em] text-brass">Konzultace</p>
-        <h2 id={titleId} className="mt-3 font-display text-[34px] font-light text-ink">
+        <h2 id={titleId} className="mt-3 font-display text-[34px] text-ink">
           Domluvit konzultaci
         </h2>
         <p className="mt-3 text-[15px] leading-7">
@@ -432,7 +432,7 @@ export function LegalModal({ kind, onClose }: LegalModalProps) {
       <CloseButton onClose={onClose} />
       <div className="px-6 py-10 md:px-10">
         <p className="text-[11px] uppercase tracking-[0.18em] text-brass">Právní informace</p>
-        <h2 id={titleId} className="mt-3 font-display text-[36px] font-light text-ink">
+        <h2 id={titleId} className="mt-3 font-display text-[36px] text-ink">
           {title}
         </h2>
         {kind === 'cookies' ? (

@@ -44,7 +44,7 @@ export function Hero({ onConsult }: HeroProps) {
           Patrik Jakeš · Architekt & Investor · Praha
         </motion.p>
 
-        <h1 className="max-w-[14ch] font-display text-[48px] font-light leading-[0.92] tracking-[-0.03em] text-limestone sm:text-[68px] md:text-[84px] lg:text-[96px]">
+        <h1 className="max-w-[14ch] font-display text-[48px] leading-[0.92] tracking-[-0.03em] text-limestone sm:text-[68px] md:text-[84px] lg:text-[96px]">
           {lines.map((line, index) => (
             <span key={line} className="block overflow-hidden">
               <motion.span
